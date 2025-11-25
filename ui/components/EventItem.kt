@@ -118,11 +118,6 @@ fun EventItem(
     }
 }
 
-// Funzione helper per formattare la data (es. "25 Nov, 2024")
-fun formatEventDate(timestamp: Long): String {
-    val sdf = SimpleDateFormat("dd MMM, yyyy - HH:mm", Locale.getDefault())
-    return sdf.format(Date(timestamp))
-}
 
 // --- PREVIEW ---
 // Questo serve per vedere l'anteprima in Android Studio senza avviare l'app
